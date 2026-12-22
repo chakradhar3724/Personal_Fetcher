@@ -105,6 +105,35 @@ Personal_Fetcher/
 │   └── selected_papers/
 │
 └── outputs/
+```
+
+The `data/` and `outputs/` folders are created on first run.
+
+---
+
+## How to Run
+
+1. Install [Ollama](https://ollama.com) and download the default model:
+
+```bash
+ollama pull qwen2.5:7b
+```
+
+2. Get the code and install the dependencies:
+
+```bash
+git clone https://github.com/chakradhar3724/Personal_Fetcher.git
+cd Personal_Fetcher
+pip install -r requirements.txt
+```
+
+3. Start the app:
+
+```bash
+streamlit run app.py
+```
+
+To use a different model, set `OLLAMA_MODEL` in a `.env` file.
 
 
 ---
